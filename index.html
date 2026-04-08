@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="si">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wedding Invitation | විවාහ මංගල ආරාධනා පත්‍රය</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Montserrat:wght@100..900&display=swap" rel="stylesheet">
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+    <div class="loader">
+        <div class="loader-content">
+            <h2 class="loader-text">Loading...</h2>
+        </div>
+    </div>
+
+    <main id="main-content">
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="overlay"></div>
+            <div class="hero-content" data-aos="fade-up">
+                <p class="subtitle">Save the Date</p>
+                <h1 class="names">අර්ජුන් & මල්කි</h1>
+                <p class="date">2024 සැප්තැම්බර් 15</p>
+                <div class="scroll-indicator">
+                    <i data-lucide="chevron-down"></i>
+                </div>
+            </div>
+        </section>
+
+        <!-- Invitation Text -->
+        <section class="invitation">
+            <div class="container">
+                <div class="floral-icon">
+                    <i data-lucide="flower-2"></i>
+                </div>
+                <p class="message" data-aos="fade-up">
+                    අපගේ ජීවිතයේ නව පරිච්ඡේදයක් ආරම්භ කරන මෙම සුවිශේෂී මොහොතේදී, 
+                    අපගේ විවාහ මංගලෝත්සවය සඳහා ඔබට ගෞරවයෙන් ආරාධනා කර සිටිමු.
+                </p>
+                <div class="details" data-aos="fade-up">
+                    <div class="detail-item">
+                        <i data-lucide="calendar"></i>
+                        <h3>දිනය</h3>
+                        <p>2024 සැප්තැම්බර් 15</p>
+                    </div>
+                    <div class="detail-item">
+                        <i data-lucide="clock"></i>
+                        <h3>වේලාව</h3>
+                        <p>පෙ.ව. 10:30 සිට</p>
+                    </div>
+                    <div class="detail-item">
+                        <i data-lucide="map-pin"></i>
+                        <h3>ස්ථානය</h3>
+                        <p>ග්‍රෑන්ඩ් හොටෙල්, කොළඹ</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- RSVP Section -->
+        <section class="rsvp" id="rsvp-section">
+            <div class="container">
+                <h2 class="section-title">ඔබගේ පැමිණීම තහවුරු කරන්න</h2>
+                <p>කරුණාකර පහත පෝරමය පුරවා ඔබ එන බව අපට දන්වන්න.</p>
+                
+                <form id="rsvp-form" class="rsvp-form">
+                    <div class="form-group">
+                        <label for="guest-name">නම</label>
+                        <input type="text" id="guest-name" name="name" placeholder="ඔබේ නම මෙතන ලියන්න" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="guest-phone">දුරකථන අංකය</label>
+                        <input type="tel" id="guest-phone" name="phone" placeholder="07x xxxxxxx" required>
+                    </div>
+                    <button type="submit" id="submit-btn" class="submit-btn">
+                        <span>තහවුරු කරන්න</span>
+                        <i data-lucide="send"></i>
+                    </button>
+                </form>
+
+                <div id="success-message" class="success-message hidden">
+                    <i data-lucide="check-circle-2"></i>
+                    <h3>ස්තූතියි!</h3>
+                    <p>ඔබගේ පැමිණීම සාර්ථකව තහවුරු කරන ලදී. හමුවෙමු!</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2024 අර්ජුන් & මල්කිගේ විවාහ මංගල්‍යය</p>
+    </footer>
+
+    <!-- Firebase SDK -->
+    <script type="module" src="firebase-config.js"></script>
+    <script type="module" src="app.js"></script>
+    <script>
+        // Initialize Lucide Icons
+        lucide.createIcons();
+        
+        // Hide loader on load
+        window.addEventListener('load', () => {
+            const loader = document.querySelector('.loader');
+            loader.style.opacity = '0';
+            setTimeout(() => {
+                loader.style.display = 'none';
+            }, 500);
+        });
+    </script>
+</body>
+</html>
